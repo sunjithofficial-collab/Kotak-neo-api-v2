@@ -66,4 +66,4 @@ class AgentAnalyzeRequest(BaseModel):
     options_data: list[dict]
     model_provider: str = "deepseek" # "ollama" or "deepseek"
     model_name: str = "Deepseek-V4-Flash"#"minimax-m2.5:cloud" # e.g. "llama3", "deepseek-coder", etc.
-    api_key: Optional[str] = "sk-c8e8f98bbfc747baa5b84ebd779ca501" # For deepseek if needed
+    api_key: Optional[str] = "" # For deepseek if needed
